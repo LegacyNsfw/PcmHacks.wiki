@@ -1,13 +1,11 @@
 This is still in the very early stages of development.
 
-If you're using an AllPro adapter, you'll want the latest firmware:
+If you're using an AllPro adapter, you'll want the latest firmware, which at the moment is version 1.21.  Devices shipped after June 2018 will have this version already installed but older devices may need to be updated. 
 
-https://github.com/antuspcm/allpro/tree/4xj1850
+Update instructions are available here:
 
-...which can be flashed using this tool:
+http://www.obddiag.net/allpro_prog.html
 
-http://www.flashmagictool.com/download.html
+And the latest firmware is available here, from the manufacturer:
 
-..and these instructions:
-
-http://obddiag.net/allpro_prog.html
+http://www.obddiag.net/allpro/allpro-hex.zip
