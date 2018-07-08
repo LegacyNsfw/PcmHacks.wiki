@@ -4,6 +4,7 @@ Currently, we support the following:
 
 * The "Read Properties" button will read several properties of supported Powertrain Control Modules, for example it produces this output from a 2002 Corvette:
 
+
     [11:27:36:044]  VIN: 1G1YY12S925100000
     [11:27:36:153]  OS ID: 12593358
     [11:27:36:230]  Calibration ID: 9391431
@@ -11,6 +12,7 @@ Currently, we support the following:
     [11:27:36:553]  Serial Number: 1EB1WTDK1232
     [11:27:36:647]  Broad Cast Code: DCPU
     [11:27:36:726]  MEC: 0
+
 
 * The "Read Full Contents" button will read the entire flash-memory contents of a 512kb PCM. It will probably also work with 1MB PCMs, we just haven't tried that yet. You should be able to open the resulting file in TunerPro to view the contents.
 
