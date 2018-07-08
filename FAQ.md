@@ -1,3 +1,11 @@
+**WTF?!?! My car won't start!?!?!**
+
+Don't panic. In most cases everything will return to normal after a minute or so. However, in some cases the PCM will need to be rebooted by pulling the fuse. (Merely turning off the ignition will not suffice, because the PCM will still be powered by the battery.)
+    
+Currently there is a known issue with the AllPro interface which sometimes leads to this situation. We're working it, and we apologize for the inconvenience.  
+    
+Pull the PCM fuse (or fuses), wait 10 seconds, replace the fuses, wait 30 seconds, and everything will be fine.
+
 **Why are two .bin files from the very same vehicle so different?**
     
 You might notice that reading the same PCM twice can produce .bin files with very different content in the 16384-32767 address range (0x4000-0x7FFF in hexadecimal). This is not unusual, and does not indicate a problem.  
