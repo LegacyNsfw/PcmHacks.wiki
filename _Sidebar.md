@@ -1,4 +1,5 @@
 * [Project Home](https://github.com/LegacyNsfw/PcmHacks/)
 * [Wiki Home](https://github.com/LegacyNsfw/PcmHacks/wiki)
 * [Supported Devices](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices)
+* [AllPro Firmware](https://github.com/LegacyNsfw/PcmHacks/wiki/AllPro)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
