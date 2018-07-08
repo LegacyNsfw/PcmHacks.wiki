@@ -2,8 +2,9 @@ This is still in the very early stages of development.
 
 Currently, we support the following:
 
-* The "Read Properties" button will read several properties of supported Powertrain Control Modules, for example it produces this output from a 2002 Corvette:
+* The "Read Properties" button will read several properties of supported Powertrain Control Modules.
 
+For example, it produces this output from a 2002 Corvette:
 
     [11:27:36:044]  VIN: 1G1YY12S925100000
     [11:27:36:153]  OS ID: 12593358
