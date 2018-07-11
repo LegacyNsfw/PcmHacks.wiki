@@ -11,3 +11,5 @@ As of July 2018, the following devices are supported, with the following known i
 * AVT 852 - These devices are fully supported, and the only drawbacks are the price and the process of acquiring one. They cost about $275 and are only available from the manufacturer, and the manufacturer does not have an online store.
 
 * Any J2534 device - In theory, any of them should work. We've only tested with the VxDiag GDS2, which is available for about $125 on Amazon. 
+
+You might notice that ELM / ELM 327 devices are not in this list. Unfortunately there are so many low-quality knock-offs that it has become hard to find a good one, so we haven't tested with any. If you find one that works, let us know by filing an issue above. Be sure to indicate exactly who made it, and what model it is, and where you bought it, so that other people will have a good chance of getting exactly the same device.
