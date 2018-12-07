@@ -22,3 +22,9 @@ Fortunately, the PCM also has the built-in ability to do two interesting things.
 
 So, to read the entire contents of the PCM's flash memory, Antus wrote a "kernel" (a small piece of software that executes on the PCM) which PCM Hammer sends to the PCM and executes. From that point onward, PCM Hammer is no longer exchanging messages with software written by General Motors, it is talking with software written by Antus. PCM Hammer asks Antus' kernel to send the contents of the PCM's flash memory in small chunks, and saves each chunk to disk.
 
+### Writing changes to flash memory
+
+One of the things that makes this process tricky is that you can't be executing code that lives in the flash memory while you erase and re-write flash memory. Partway through that process, there would be no code left to execute.
+
+So again we transmit a kernel to the PCM, execute it, and exchange messages with that kernel to walk through the process of erasing and rewriting the flash memory. Since the kernel is in RAM, not flash, we don't have the problem of pulling the rug out from under ourselves in the middle of the job.
+
