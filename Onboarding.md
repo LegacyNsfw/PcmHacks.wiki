@@ -15,7 +15,7 @@ NSFW is working on C code, so little-or-no assembly will be needed. Hopefully. I
 It uses the VPW version of the J1850 protocol, which is one of the OBD2 family of protocols. See also:
 http://www.fastfieros.com/tech/vpw_communication_protocol.htm
 
-### How does the all commmunicate with the OBD2 interface devices?
+### How does the app commmunicate with the OBD2 interface devices?
 
 There are three answers to this...
 
