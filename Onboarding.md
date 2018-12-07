@@ -27,3 +27,20 @@ It supports J2534, which is a Windows API for OBD2 devices. Tazzi from Envyous C
 
 Note that all three of the above are just ways to send and receive J1850 VPW messages. They're just three different ways to send and receive J1850 VPW, because that's the only language the PCM understands.
 
+### What is recovery mode?
+
+If you wipe the calibration from a PCM, but leave the operating system in place, the PCM won't be able to run an engine, but it will respond to enough VPW messages that you can transfer a kernel and re-flash the calibration. A PCM in recovery mode will transmit "8C FE F0 3F" messages every second or so.
+
+### What is BDM?
+
+The acrynym expands to "background debug mode" and it's a method of controlling embedded computers via special hardware. If you completely wipe the flash memory of a PCM, you can attach a BDM device (which requires soldering 8 wires) and replace the entire contents of the flash memory. 
+
+You'll need one of these: https://www.usbjtag.com/zenshop/index.php?main_page=product_info&cPath=1&products_id=11
+
+We need to add the instructions to the github repository at some point, just in case.
+
+### This page is too short.
+
+Sure is. For further reading, try searching the web for "Dimented24x7 PCM" (without the quotes). He did a ton of the early research and assembly coding that made this project possible, and posted a lot on pcmhacking.net and related forums. But then he disappeared. We just hope he's OK.
+
+Surprisingly enough, there's also some pretty detailed information about PCM communications on the HP Tuners forums from the very early days of that project. 
