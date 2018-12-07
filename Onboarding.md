@@ -23,11 +23,13 @@ Note that all three of the above are just different ways to send and receive J18
 
 You'll need a power supply that can put out 13 volts. Programming becomes unreliable around 12 volts, so 13 is better.
 
-You'll need an OBD2 connector like the ones found in cars, so that you can hook up your OBD2 interface(s). These are available from lots of online retailers, including Amazon.
+You'll need an OBD2 connector like the ones found in cars, so that you can hook up your OBD2 interface(s). These are available from lots of online retailers, including Amazon. (These have 16 pins. You'll only need 4 of them.)
 
 You'll probably want a "blue" PCM connector. (These have 80 pins. You'll only need to use 4 of them.)
 
-You'll need to connect a few wires on the PCM, OBD2 connector, and power supply... not enough detail... must finish this...
+You'll need to fun a few wires between the PCM, OBD2 connector, and power supply... 
+
+https://sites.google.com/site/sloppywiki/tuning-information/obd2-bench-harness
 
 ### What's the Arduino project for?
 
