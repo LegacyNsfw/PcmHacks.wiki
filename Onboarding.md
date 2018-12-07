@@ -1,5 +1,3 @@
-# So you want to contribute
-
 Open source projects should have an "onboarding" document that helps contributors-to-be get familiar with the project and the context around the project. Unfortunately, this is ours, and it is admittedly terrible. Please bear with us. This stuff is complex and poorly documented and it's going to take a lot of time and effort to change that.
 
 So far, all we have is this list of things you might want to know, in approximately random order.
