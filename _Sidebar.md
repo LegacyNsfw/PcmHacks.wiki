@@ -4,4 +4,5 @@
 * [AllPro Firmware](https://github.com/LegacyNsfw/PcmHacks/wiki/AllPro)
 * [How Tuning Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Tuning)
 * [How PCM Hammer Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Implementation)
+* [Onboarding](https://github.com/LegacyNsfw/PcmHacks/wiki/Onboarding)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
