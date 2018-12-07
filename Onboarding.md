@@ -2,14 +2,6 @@ Open source projects should have an "onboarding" document that helps contributor
 
 So far, all we have is this list of things you might want to know, in approximately random order.
 
-### What's the CPU inside the PCM?
-
-The PCM has a Motorola 68332 CPU, which is a derivative of the 68030, which is a derivative of the 68000. If you're well versed in computer history (or just old) you might recognize this as the same family as the early Macs, the Sega Genesis gaming console, and maybe the Commodore Amiga.
-
-But the CPU details only matter if you want to write code for it and you're stuck with assembly... which is traditionally how it's done in projects like this one. Antus wrote the reading kernel in asm, and another collaborator (not sure he wants to be named yet) is working on a writing kernel in asm. In between we tried to use the write kernel created by Dimented24x7 (which he kindly granted permission to distribute), but it uses a messaging protocol that doesn't work well with ELM-based interface devices.
-
-NSFW is working on C code, so little-or-no assembly will be needed. Hopefully. It's looking like we'll have a working asm kernel soon, so the C thing is starting to look like an art project now... Fun to work on, but not sure if anyone will actually want it.
-
 ### How does the app communicate with the PCM?
 
 It uses the VPW version of the J1850 protocol, which is one of the OBD2 family of protocols. See also:
@@ -27,6 +19,22 @@ It supports J2534, which is a Windows API for OBD2 devices. Tazzi from Envyous C
 
 Note that all three of the above are just different ways to send and receive J1850 VPW messages - because that's the only language the PCM understands.
 
+### How do I get a PCM set up on my workbench for test use?
+
+You'll need a power supply that can put out 13 volts. Programming becomes unreliable around 12 volts, so 13 is better.
+
+You'll need an OBD2 connector like the ones found in cars, so that you can hook up your OBD2 interface(s). These are available from lots of online retailers, including Amazon.
+
+You'll probably want a "blue" PCM connector. (These have 80 pins. You'll only need to use 4 of them.)
+
+You'll need to connect a few wires on the PCM, OBD2 connector, and power supply... not enough detail... must finish this...
+
+### What's the Arduino project for?
+
+At the time of this writing, there is only one Arduino project in the repository.... It lets you connect an Arduino to a VPW bus, and the Arduino will monitor messages, printing them via the Arduino's USB serial port. This is pretty helpful for seeing what's going on when debugging PC-PCM communications.
+
+We need instructions for setting it up.
+
 ### What is recovery mode?
 
 If you wipe the calibration from a PCM, but leave the operating system in place, the PCM won't be able to run an engine, but it will respond to enough VPW messages that you can transfer a kernel and re-flash the calibration. A PCM in recovery mode will transmit "8C FE F0 3F" messages every second or so.
@@ -38,6 +46,14 @@ The acrynym expands to "background debug mode" and it's a method of controlling 
 You'll need one of these: https://www.usbjtag.com/zenshop/index.php?main_page=product_info&cPath=1&products_id=11
 
 We need to add the instructions to the github repository at some point, just in case.
+
+### What's the CPU inside the PCM?
+
+The PCM has a Motorola 68332 CPU, which is a derivative of the 68030, which is a derivative of the 68000. If you're well versed in computer history (or just old) you might recognize this as the same family as the early Macs, the Sega Genesis gaming console, and maybe the Commodore Amiga.
+
+But the CPU details only matter if you want to write code for it and you're stuck with assembly... which is traditionally how it's done in projects like this one. Antus wrote the reading kernel in asm, and another collaborator (not sure he wants to be named yet) is working on a writing kernel in asm. In between we tried to use the write kernel created by Dimented24x7 (which he kindly granted permission to distribute), but it uses a messaging protocol that doesn't work well with ELM-based interface devices.
+
+NSFW is working on C code, so little-or-no assembly will be needed. Hopefully. It's looking like we'll have a working asm kernel soon, so the C thing is starting to look like an art project now... Fun to work on, but not sure if anyone will actually want it.
 
 ### This page is too short.
 
