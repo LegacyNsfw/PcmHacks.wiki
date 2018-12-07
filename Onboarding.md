@@ -25,7 +25,7 @@ It supports the AVT-852, which uses a proprietary binary serial protocol. It's q
 
 It supports J2534, which is a Windows API for OBD2 devices. Tazzi from Envyous Customs wrote the J2534 layer and kindly granted permission to distribute it.
 
-Note that all three of the above are just ways to send and receive J1850 VPW messages. They're just three different ways to send and receive J1850 VPW, because that's the only language the PCM understands.
+Note that all three of the above are just different ways to send and receive J1850 VPW messages - because that's the only language the PCM understands.
 
 ### What is recovery mode?
 
