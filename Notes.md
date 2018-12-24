@@ -6,7 +6,7 @@ Everything written in this entire wiki is based on observations. Nothing here sh
 
 The 411 PCM was used from 1999-2002 in many GM cars and trucks, and into 2003 in Corvettes. It has 512kb of flash memory. 
 
-The 896 PCM is essentially the same but with 1025kb of flash memory (1 megabyte). 
+The 896 PCM is essentially the same but with 1024kb of flash memory (1 megabyte). 
 
 ### Mixing and matching
 
