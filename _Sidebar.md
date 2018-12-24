@@ -6,3 +6,4 @@
 * [How PCM Hammer Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Implementation)
 * [Onboarding](https://github.com/LegacyNsfw/PcmHacks/wiki/Onboarding)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
+* [Random Notes](https://github.com/LegacyNsfw/PcmHacks/wiki/Notes)
