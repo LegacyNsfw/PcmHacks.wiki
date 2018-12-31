@@ -8,6 +8,7 @@
 1. Rebuild all.
 1. Copy the read-kernel.bin and write-kernel.bin files from the Kernels directory to the bin\debug directory.
 1. Zip the entire contents of the bin\debug directory.
+1. Create a new release at GitHub.
 1. Notify the folks who have expressed interest in testing new releases.
 1. If that testing goes well, tell the world.
 
