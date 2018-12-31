@@ -9,11 +9,11 @@
 
 ### Manual tests (use as many interfaces as you have)
 
-# Get properties
-# Full read
-# Full read, cancel, wait several seconds (PCM will reboot) and try Get Properties.
-# Full read, terminate the app, reopen, confirm the Get Properties fails, use Halt Kernel, wait, confirm Get Properties works.
-# Modify VIN
-# Quick Comparison
-# Test Write
-# Write Calibration
+* Get properties
+* Full read
+* Full read, cancel, wait several seconds (PCM will reboot) and try Get Properties.
+* Full read, terminate the app, reopen, confirm the Get Properties fails, use Halt Kernel, wait, confirm Get Properties works.
+* Modify VIN
+* Quick Comparison
+* Test Write
+* Write Calibration
