@@ -5,7 +5,7 @@
 1. In the release branch, update versions in C# and in the kernels.
 1. In the release branch, update the link to the help page, in MainForm.LoadHelp (there's a version number in the URL)
 
-### Manual tests (use as many interfaces as you have)
+Manual tests:
 
 * Get properties
 * Full read
