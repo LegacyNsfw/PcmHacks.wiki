@@ -8,3 +8,4 @@
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
 * [Release Checklist](https://github.com/LegacyNsfw/PcmHacks/wiki/Release-Checklist)
 * [Random Notes](https://github.com/LegacyNsfw/PcmHacks/wiki/Notes)
+* [Random Links](https://github.com/LegacyNsfw/PcmHacks/wiki/Links)
