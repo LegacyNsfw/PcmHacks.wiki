@@ -1,5 +1,5 @@
 * [Project Home](https://github.com/LegacyNsfw/PcmHacks/)
-* [Wiki Home](https://github.com/LegacyNsfw/PcmHacks/wiki)
+* [Wiki Home](https://github.com/LegacyNsfw/PcmHacks/wiki/PCM-Hammer)
 * [Supported Devices](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices)
 * [AllPro Firmware](https://github.com/LegacyNsfw/PcmHacks/wiki/AllPro)
 * [How Tuning Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Tuning)
