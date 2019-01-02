@@ -1,6 +1,18 @@
-This is still in the very early stages of development.
+### What is PCM Hammer?
 
-Currently, we support the following:
+It's free software that will allow you to read and/or modify the flash memory of a General Motors Powertrain Control Module (PCM) from the late 1990s through middle 2000s. It is relatively new and untested, so be careful with it.
+
+### Who is it for?
+
+It is primarily intended for people who want to tune their cars. However, the "clone" feature is also useful if you simply want to replace your PCM with a new one - you'll want to read the entire flash content from the old PCM, and write the parameter blocks to the new PCM. 
+
+### What else will I need?
+
+You'll need an OBD2 interface that supports J1850 VPW communications (J1850 VPW is the OBD2 variant used by the PCMs that the app supports). For a list of supported devices, click the "Supported Devices" link in the sidebar.
+
+### What do the buttons do?
+
+* When you start PCM Hammer for the first time, you'll need to tell it what kind of OBD2 interface you have, using the "Select Interface" button.
 
 * The "Read Properties" button will read several properties of supported Powertrain Control Modules.
 
