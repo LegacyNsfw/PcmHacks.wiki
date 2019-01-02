@@ -10,7 +10,7 @@ It is primarily intended for people who want to tune their cars. However, the "c
 
 You'll need an OBD2 interface that supports J1850 VPW communications (J1850 VPW is the OBD2 variant used by the PCMs that the app supports). For a list of supported devices, click the "Supported Devices" link in the sidebar.
 
-### Where can I contact other users?
+### Where can I connect with the community of PCM Hammer users?
 
 Please see the PcmHacking.Net forum, specifically the GM sub-forum, here: https://pcmhacking.net/forums/viewforum.php?f=8
 
