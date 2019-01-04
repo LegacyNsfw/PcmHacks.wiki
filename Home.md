@@ -12,11 +12,11 @@ Pick the most recent release from the list, here: https://github.com/LegacyNsfw/
 
 ### What else will I need?
 
-You'll need an OBD2 interface that supports J1850 VPW communications (J1850 VPW is the OBD2 variant used by the PCMs that the app supports). For a list of supported devices, click the "Supported Devices" link in the sidebar.
+You'll need an OBD2 interface that supports J1850 VPW communications (J1850 VPW is the OBD2 variant used by the PCMs that the app supports). [Click here for a list of supported devices.](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices) Or click the "Supported Devices" link in the sidebar.
 
 ### Where can I connect with the community of PCM Hammer users?
 
-Please see the PcmHacking.Net forum, specifically the GM sub-forum, here: https://pcmhacking.net/forums/viewforum.php?f=8
+Please see the PcmHacking.Net forum, specifically the GM sub-forum, here: https://pcmhacking.net/forums/viewforum.php?f=42
 
 ### What do the buttons do?
 
