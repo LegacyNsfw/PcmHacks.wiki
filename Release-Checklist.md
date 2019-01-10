@@ -20,8 +20,8 @@ Manual tests:
 * Full read
 * Full read, cancel, wait several seconds (PCM will reboot) and try Get Properties.
 * Full read, terminate the app, reopen, confirm that Get Properties fails, use Halt Kernel, wait, confirm Get Properties works.
+* Test Write
 * Test write, terminate the app, reopen, test write again, confirm that the app discovers the running kernel.
 * Modify VIN
 * Quick Comparison
-* Test Write
 * Write Calibration
