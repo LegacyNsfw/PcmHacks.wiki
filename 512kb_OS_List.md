@@ -3,7 +3,7 @@ From http://www.gearhead-efi.com/Fuel-Injection/showthread.php?2242-Segement-Tem
 All of these work with the P01 PCM.
 
 Year| Model | GM OSID
----|---|---|---
+---|---|---
 1999|	LS1	|9360361	
 1999|	Truck	|9373372	
 1999|	Vette LS1	|9379910
