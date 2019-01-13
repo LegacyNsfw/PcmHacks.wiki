@@ -4,3 +4,5 @@
 
 [Dimented24x7's initial investigation into the 411 PCM](https://www.thirdgen.org/forums/diy-prom/462548-cook-book-approach-getting.html) -- His account went silent a couple years ago, but this is really where it all started.
 
+[Operating Systems and PCMs](https://www.hotrodders.com/forum/2002-l31-5-7l-out-chevy-express-freshen-up-build-4068650-singlepost50.html) -- Just for reference.
+
