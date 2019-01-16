@@ -1,4 +1,4 @@
-* [Download] (https://github.com/LegacyNsfw/PcmHacks/releases)
+* [Download](https://github.com/LegacyNsfw/PcmHacks/releases)
 * [Project Home](https://github.com/LegacyNsfw/PcmHacks/)
 * [Wiki Home](https://github.com/LegacyNsfw/PcmHacks/wiki/) 
 * [Supported Devices](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices)
