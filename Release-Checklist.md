@@ -3,7 +3,7 @@
 1. Update Apps/PcmHammer/help.html (in the repository) to cover new features or other changes. View this file in the app to make sure it remains readable in the app's minimal HTML renderer. The app will normally fetch the help file from github, but you can force the app to load the file from its resources by setting a breakpoint in MainForm.LoadHelp and using "set next statement" to jump to the call to GetExecutingAssembly.
 1. Create a new Release/NNN branch.
 1. In the release branch, update versions in C# and (if appropriate) in the kernels.
-1. In the release branch, update the link to the help page, in MainForm.LoadHelp (there's a version number in the URL). Also confirm that the app loads the help file correctly with the new URL.
+1. In the release branch, update version string in MainForm.cs Also confirm that the app loads help.html and start.txt correctly with the new version in the URLs.
 1. Delete everything from the bin\debug directory (Build|Clean is not sufficient.)
 1. Rebuild all.
 1. Copy the read-kernel.bin and write-kernel.bin files from the Kernels directory to the bin\debug directory.
