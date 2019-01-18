@@ -13,7 +13,8 @@
 1. Notify the folks who have expressed interest in testing new releases.
 1. If that testing goes well, tell the world.
 1. If you made any changes in the release branch that should go into develop, merge them, but make sure you keep the version string in MainForm.cs null in the develop branch.
-1. Upate the version number in help.html to refer to the next (unreleased) version.
+1. Update the version number in help.html to refer to the next (unreleased) version.
+1. Add "this release is obsolete" to the notes for the previous version.
 
 (At some point we'll switch to releasing non-debug builds, and perhaps create an actual installer too.)
 
