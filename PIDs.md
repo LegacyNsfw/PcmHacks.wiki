@@ -1,4 +1,7 @@
+
 ~~~~
+Posted by beerman at https://forum.hptuners.com/showthread.php?2007-PIDs&p=157&viewfull=1#post157
+
 0000 $01 - $20 Bit Map Flash Constant
 0001 Number of Emission Related DTC
 0003 Fuel System Status
@@ -262,3 +265,4 @@ FC26
 FC27 
 FC28 
 ~~~~
+
