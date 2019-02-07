@@ -6,3 +6,5 @@
 
 [Operating Systems and PCMs](https://www.hotrodders.com/forum/2002-l31-5-7l-out-chevy-express-freshen-up-build-4068650-singlepost50.html) -- Just for reference.
 
+[Find the latest OS for any GM VIN](https://tis2web.service.gm.com/tis2web/) -- You can put in your own VIN, or you can first do a web search for a year, model name, and the word "VIN" to find a sample VIN.
+
