@@ -7,6 +7,7 @@
 * [How PCM Hammer Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Implementation)
 * [Onboarding](https://github.com/LegacyNsfw/PcmHacks/wiki/Onboarding)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
+* [Workbench Flashing](https://github.com/LegacyNsfw/PcmHacks/wiki/Workbench-Flashing)
 * [512kb OS List](https://github.com/LegacyNsfw/PcmHacks/wiki/512kb-OS-List)
 * [Release Checklist](https://github.com/LegacyNsfw/PcmHacks/wiki/Release-Checklist)
 * [Random Notes](https://github.com/LegacyNsfw/PcmHacks/wiki/Notes)
