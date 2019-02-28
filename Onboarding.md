@@ -65,8 +65,19 @@ The CPU details only matter if you want to write code for it and you're stuck wi
 
 NSFW is working on C code, so that little-or-no assembly will be needed. Hopefully. It's looking like we'll have a working assembly kernel soon, so the C thing is starting to look like an art project now... Fun to work on, but not sure if anyone will actually want it.
 
+### Where is the maximum write payload specified?
+
+Lots of places...
+
+* In the kernel code, in common.h: #define MessageBufferSize (4096+20)
+* In the Device class there's MaxSendSize property that enforces a maximum that no device can exceed. This should agree with the kernel buffer size.
+* In each Device subclass, there's a MaxSendSize set in the constructor.
+* In each ElmDeviceImplementation subclasses, there's a MexSendSize in the constructor.
+
+
 ### This page is too short.
 
 Sure is. For further reading, try searching the web for "Dimented24x7 PCM" (without the quotes). He did a ton of the early research and assembly coding that made this project possible, and posted a lot on pcmhacking.net and related forums. But then he disappeared. We just hope he's OK.
 
 Surprisingly enough, there's also some pretty detailed information about PCM communications on the HP Tuners forums from the very early days of that project. 
+
