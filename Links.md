@@ -8,3 +8,5 @@
 
 [Find the latest operating system ID and calibration IDs for any GM VIN](https://tis2web.service.gm.com/tis2web/) -- You can put in your own VIN, or you can first do a web search for a year, model name, and the word "VIN" to find a sample VIN.
 
+[Implementing J1850 VPW on a PIC](https://www.cnblogs.com/shangdawei/p/4769620.html) -- If you want to implement from the ground up for another microcontroller, this might be a good reference.
+
