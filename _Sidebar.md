@@ -8,6 +8,7 @@
 * [Onboarding](https://github.com/LegacyNsfw/PcmHacks/wiki/Onboarding)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
 * [Workbench Flashing](https://github.com/LegacyNsfw/PcmHacks/wiki/Workbench-Flashing)
+* [PCM Identification][https://github.com/LegacyNsfw/PcmHacks/wiki/PCM-Identification)
 * [512kb OS List](https://github.com/LegacyNsfw/PcmHacks/wiki/512kb-OS-List)
 * [Release Checklist](https://github.com/LegacyNsfw/PcmHacks/wiki/Release-Checklist)
 * [Random Notes](https://github.com/LegacyNsfw/PcmHacks/wiki/Notes)
