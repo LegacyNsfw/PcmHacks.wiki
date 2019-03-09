@@ -1,6 +1,7 @@
-Copied from https://www.mrk-motorsports.com/gm-iac-pcms/ - thank them for collecting this information.
+Copied from https://www.mrk-motorsports.com/gm-iac-pcms/ - if you want to link to this information, please link to that page rather than this page. They deserve credit for collecting and sharing this information.
 
-Copied here because I hate losing information when companies update their web sites.
+I've only copied here because I hate losing information when companies update their web sites.
+
 
 Service # | Hardware # | Notes
 ---|---|---
