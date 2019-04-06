@@ -10,3 +10,4 @@
 
 [Implementing J1850 VPW on a PIC](https://www.cnblogs.com/shangdawei/p/4769620.html) -- If you want to implement from the ground up for another microcontroller, this might be a good reference.
 
+[OBD2 PIDs and conversion information](http://www.totalcardiagnostics.com/support/Knowledgebase/Article/View/104/0/obd2-pids-for-programmers-technical) -- Because it helps with reverse engineering, and the next thing on the to-do list is a data logger.
