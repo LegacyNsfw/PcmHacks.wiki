@@ -17,4 +17,4 @@ Year| Model | GM OSID | Definition?
 2002|	Truck	|12209203 | Yes
 2002|	LS6	|12221588 |
 2002|	Holden	|12225074 |
-2002|	Vette LS6	|12593358 | In progress
+2002|	Vette LS6	|12593358 | Yes
