@@ -4,6 +4,6 @@ ObdLink SX | 30:00 | 4:30
 ObdLink LX | 14:00 | 3:00
 AllPro | 8:00 | ?:?? | 18:20
 AVT | ?:?? | ?:??
-DVI | 2:30 | 0:30
+DVI | 2:30 | 0:30 | 3:00
 
 All times are MM:SS. And they're approximate. And some of them are from my memory, which might be faulty.
