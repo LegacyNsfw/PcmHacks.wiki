@@ -1,8 +1,8 @@
-Device | Read | Calibration Write 
----|---|---
+Device | Read | Calibration Write | 512k Write
+---|---|---|---
 ObdLink SX | 30:00 | 4:30
 ObdLink LX | 14:00 | 3:00
-AllPro | 8:00 | ?:??
+AllPro | 8:00 | ?:?? | 18:20
 AVT | ?:?? | ?:??
 DVI | 2:30 | 0:30
 
