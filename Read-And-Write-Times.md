@@ -1,9 +1,11 @@
 Device | Read | Calibration Write | 512k Write
 ---|---|---|---
-ObdLink SX | 30:00 | 4:30
-ObdLink LX | 14:00 | 3:00
+ObdLink SX | 30:00 | 4:30 | expect over an hour
+ObdLink LX | 14:00 | 3:00 | expect 3-40 minutes
 AllPro | 8:00 | ?:?? | 18:20
-AVT | ?:?? | ?:??
+AVT | ?:?? | ?:?? | ???
 DVI | 2:30 | 0:30 | 3:00
 
 All times are MM:SS. And they're approximate. And some of them are from my memory, which might be faulty.
+
+? means I either haven't tried it (I don't own an AVT) or didn't take notes (AllPro).
