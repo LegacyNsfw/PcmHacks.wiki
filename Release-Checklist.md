@@ -1,6 +1,6 @@
 (This page is by and for PCM Hammer developers. If you are not a developer, you can ignore this.)
 
-1. Update Apps/PcmHammer/help.html (in the repository) to increment the release number and describe cover new features or other changes. View this file in the app to make sure it remains readable in the app's minimal HTML renderer. The app will normally fetch the help file from github, but you can force the app to load the file from its resources by setting a breakpoint in MainForm.LoadHelp and using "set next statement" to jump to the call to GetExecutingAssembly.
+1. Update Apps/PcmHammer/help.html (in the repository) describe new features or other changes. View this file in the app to make sure it remains readable in the app's minimal HTML renderer. The app will normally fetch the help file from github, but you can force the app to load the file from its resources by setting a breakpoint in MainForm.LoadHelp and using "set next statement" to jump to the call to GetExecutingAssembly.
 1. Create a new Release/NNN branch.
 1. In the release branch, check the version number in help.html
 1. In the release branch, update version string in MainForm.cs and (if appropriate) in common.c.
