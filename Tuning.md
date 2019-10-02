@@ -1,4 +1,4 @@
-At a very high level, there are four steps to the process of tuning a car:
+At a very high level, there are five steps to the process of tuning a car:
 
 1) Reading: Copy the calibration from the Powertrain Control Module (PCM) to a file on your personal computer.
 
@@ -19,5 +19,3 @@ PCM Hammer is a tool for the reading and writing steps of that process. It can r
 Testing can be done by feel, or by eyeballing gauges, but to do it well you will want software that can log data from the PCM and save those logs for thinking about later. 
 
 TunerPro RT is a pretty popular tool for logging data from a PCM, and for viewing and editing the calibration data. You can get it from http://tunerpro.net/  Please note that Tuner Pro and PCM Hammer were made by two different sets of people, who have never actually met or even talked yet. We can't help you much with their software, and they can't help you at all with our software. 
-
-PCM is General Motors's term for the box that contains the computer that controls the engine.  The acronym expands to "Powertrain Control Module."  It also controls the car's automatic transmission, if it has one. 
