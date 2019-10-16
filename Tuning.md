@@ -16,6 +16,10 @@ Commercial tuning software can usually help with every step of that process - an
 
 PCM Hammer is a tool for the reading and writing steps of that process. It can read the PCM from some General Motors cars of the late 1990s and early 2000s, and save it to your PC. Later, after you modify the calibration file, PCM Hammer can write the changes back to your PCM.
 
-Testing can be done by feel, or by eyeballing gauges, but to do it well you will want software that can log data from the PCM and save those logs for thinking about later. 
+Testing can be done by feel, or by eyeballing gauges, but to do it well you will want software that can log data from the PCM and save those logs for thinking about later.  Work has started on an open-source logging app (see the Apps\PcmLogger folder), but is presently still a few features short of being truly useful.
 
-TunerPro RT is a pretty popular tool for logging data from a PCM, and for viewing and editing the calibration data. You can get it from http://tunerpro.net/  Please note that Tuner Pro and PCM Hammer were made by two different sets of people, who have never actually met or even talked yet. We can't help you much with their software, and they can't help you at all with our software. 
+TunerPro is a pretty popular tool for viewing and edit editing the the calibration data from your PCM. In order to use it, you will need an XDF file that matches your PCM's operating system - this file tells TunerPro where to find the tables, constants, and switches in the .bin files.
+
+TunerPro RT adds some data logging features. In order to use that you will need an ADX file that matches your interface hardware. ADX files are difficult to work on, so they are pretty scarce.
+
+You can get either version of TunerPro from http://tunerpro.net/  Please note that Tuner Pro and PCM Hammer were made by two different sets of people, who have never actually met or even talked yet. We can't help you with their software, and they can't help you with our software. 
