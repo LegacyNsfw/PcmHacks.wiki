@@ -6,8 +6,9 @@
 1. In the release branch, update AppVersion string in MainForm.cs and (if appropriate) in common.c.
 1. Delete everything from the bin\debug directory (Build|Clean is not sufficient.)
 1. Rebuild all.
-1. Also confirm that the app loads help.html and start.txt correctly with the new version in the URLs.
 1. Copy the read-kernel.bin and write-kernel.bin files from the Kernels directory to the bin\debug directory.
+1. git push
+1. Confirm that the app loads help.html and start.txt correctly with the new version in the URLs.
 1. To zip the entire contents of the bin\debug directory: Rename the Debug directory to PcmHammerNNN (where NNN is the release number), the right-click, pick "Send To", pick "Compressed (Zipped) Folder".
 1. Create a new release at GitHub. Use a tag of the form YYYY.MM.DD.NN (where NN is 01, 02, or whatever)
 1. Notify the folks who have expressed interest in testing new releases.
