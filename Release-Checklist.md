@@ -2,7 +2,7 @@
 
 1. Update Apps/PcmHammer/help.html (in the repository) describe new features or other changes. View this file in the app to make sure it remains readable in the app's minimal HTML renderer. The app will normally fetch the help file from github, but you can force the app to load the file from its resources by setting a breakpoint in MainForm.LoadHelp and using "set next statement" to jump to the call to GetExecutingAssembly.
 1. Create a new Release/NNN branch.
-1. In the release branch, check the version number in help.html
+1. In the release branch, update the version number in help.html (change from "Development Release" to "Release NNN")
 1. In the release branch, update version string in MainForm.cs and (if appropriate) in common.c.
 1. Delete everything from the bin\debug directory (Build|Clean is not sufficient.)
 1. Rebuild all.
@@ -13,7 +13,6 @@
 1. Notify the folks who have expressed interest in testing new releases.
 1. If that testing goes well, tell the world.
 1. If you made any changes in the release branch that should go into develop, merge them, but make sure you keep the version string in MainForm.cs null in the develop branch.
-1. Update the version number in help.html to refer to the next (unreleased) version.
 1. Add "this release is obsolete" to the notes for the previous version.
 
 (At some point we'll switch to releasing non-debug builds, and perhaps create an actual installer too.)
