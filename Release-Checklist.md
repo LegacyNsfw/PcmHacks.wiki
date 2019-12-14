@@ -4,9 +4,9 @@
 1. Create a new Release/NNN branch.
 1. In the release branch, update the version number in help.html (change from "Development Release" to "Release NNN")
 1. In the release branch, update AppVersion string in MainForm.cs and (if appropriate) in common.c.
-1. Delete everything from the bin\debug directory (Build|Clean is not sufficient.)
+1. Run PrepareRelease-BeforeVsBuild.bat to delete everything from the bin\debug directory (Build|Clean is not sufficient.)
 1. Rebuild all.
-1. Copy the kernel.bin from the Kernels directory to the bin\debug directory (just run build.bat).
+1. Run PrepareRelease-AfterVsBuild.bat to add the kernel.bin file and logger files.
 1. git push
 1. Confirm that the app loads help.html and start.txt correctly with the new version in the URLs.
 1. To zip the entire contents of the bin\debug directory: Rename the Debug directory to PcmHammerNNN (where NNN is the release number), the right-click, pick "Send To", pick "Compressed (Zipped) Folder".
