@@ -10,10 +10,10 @@
 1. git push
 1. Confirm that the app loads help.html and start.txt correctly with the new version in the URLs.
 1. To zip the entire contents of the bin\debug directory: Rename the Debug directory to PcmHammerNNN (where NNN is the release number), the right-click, pick "Send To", pick "Compressed (Zipped) Folder".
-1. Create a new release at GitHub. Use a tag of the form YYYY.MM.DD.NN (where NN is 01, 02, or whatever)
-1. Notify the folks who have expressed interest in testing new releases.
+1. Create a new release at GitHub. Use a tag of the form YYYY.MM.DD.NN (where NN is 01, 02, or whatever).  Start by opening the page for the previous release, clicking 'edit' and copying all of the text. Then make changes as appropriate for the new release.
+1. Post in the main thread at PcmHacking.net to notify the folks who have expressed interest in testing new releases.
 1. Wait for a [full test pass](https://github.com/LegacyNsfw/PcmHacks/wiki/Full-Test-Pass)?
-1. If that testing goes well, tell the world.
+1. If that testing goes well, tell the world. (LS1Tech, CorvetteForum, Facebook, Twitter, Smoke signals...)
 1. If you made any changes in the release branch that should go into develop, merge them, but make sure you keep the version string in MainForm.cs null in the develop branch.
 1. Add "this release is obsolete" to the notes for the previous version.
 
