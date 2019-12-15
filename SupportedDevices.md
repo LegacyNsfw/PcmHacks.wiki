@@ -1,6 +1,6 @@
 As of July 2018, the following devices are supported, with the following known issues:
 
-* ObdLink ScanTool MX, LX (preferred) or SX (slow, but works) - These devices are supported, however they do not support high speed / 4X communications, so a full read of a 512kb PCM will take roughly 30 minutes. That's long enough that we advise using a Battery Tender or similar device to ensure that your battery doesn't die. However these devices are inexpensive and readily available.
+* ObdLink ScanTool LX (preferred) or SX (slow, but works) - These devices are supported, however they do not support high speed / 4X communications, so a full read of a 512kb PCM will take roughly 30 minutes. That's long enough that we advise using a Battery Tender or similar device to ensure that your battery doesn't die. However these devices are inexpensive and readily available. The ScanTool MX is not officially supported, but if you have one please give it a try and let us know if it works. (at pcmhacking.net).
 
 * AVT 852 - These devices are fully supported, and the only drawbacks are the price and the process of acquiring one. They cost about $275 and are only available from the manufacturer, and the manufacturer does not have an online store.
 
