@@ -17,3 +17,4 @@
 * [Flex Fuel](https://github.com/LegacyNsfw/PcmHacks/wiki/Flex-Fuel)
 * [BDM](https://github.com/LegacyNsfw/PcmHacks/wiki/BDM)
 * [Read/Write Times](https://github.com/LegacyNsfw/PcmHacks/wiki/Read-And-Write-Times)
+* [Acknowledgements](https://github.com/LegacyNsfw/PcmHacks/wiki/Acknowledgements)
