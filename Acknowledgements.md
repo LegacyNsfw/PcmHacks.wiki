@@ -1,5 +1,6 @@
-"if I have seen further, it is by standing on the shoulders of giants."
-- Isaac Newton
+> if I have seen further, it is by standing on the shoulders of giants.
+> 
+> Isaac Newton
 
 https://www.thirdgen.org/forums/diy-prom/507563-pcm-hacking-101-step.html
 
