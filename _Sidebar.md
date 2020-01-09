@@ -1,4 +1,4 @@
-* [Where do I start?](https://github.com/LegacyNsfw/PcmHacks/GettingStarted)
+* [Where do I start?](https://github.com/LegacyNsfw/PcmHacks/wiki/GettingStarted)
 * [Download](https://github.com/LegacyNsfw/PcmHacks/releases)
 * [Project Home](https://github.com/LegacyNsfw/PcmHacks/)
 * [Wiki Home](https://github.com/LegacyNsfw/PcmHacks/wiki/) 
