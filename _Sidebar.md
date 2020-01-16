@@ -8,14 +8,14 @@
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
 * [Acknowledgements](https://github.com/LegacyNsfw/PcmHacks/wiki/Acknowledgements)
 
-** For Developers **
+**For Developers**
 
 * [How PCM Hammer Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Implementation)
 * [Onboarding](https://github.com/LegacyNsfw/PcmHacks/wiki/Onboarding)
 * [Release Checklist](https://github.com/LegacyNsfw/PcmHacks/wiki/Release-Checklist)
 * [BDM](https://github.com/LegacyNsfw/PcmHacks/wiki/BDM)
 
-** Misc **
+**Misc**
 
 * [Workbench Flashing](https://github.com/LegacyNsfw/PcmHacks/wiki/Workbench-Flashing)
 * [AllPro Firmware](https://github.com/LegacyNsfw/PcmHacks/wiki/AllPro)
@@ -24,7 +24,7 @@
 * [Random Links](https://github.com/LegacyNsfw/PcmHacks/wiki/Links)
 * [Project Home](https://github.com/LegacyNsfw/PcmHacks/)
 
-** PCM Hardware & Firmware **
+**PCM Hardware & Firmware**
 
 * [PCM Identification](https://github.com/LegacyNsfw/PcmHacks/wiki/PCM-Identification)
 * [512kb OS List](https://github.com/LegacyNsfw/PcmHacks/wiki/512kb-OS-List)
