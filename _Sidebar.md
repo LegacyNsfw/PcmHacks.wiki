@@ -15,6 +15,13 @@
 * [Release Checklist](https://github.com/LegacyNsfw/PcmHacks/wiki/Release-Checklist)
 * [BDM](https://github.com/LegacyNsfw/PcmHacks/wiki/BDM)
 
+**PCM Hardware & Firmware**
+
+* [PCM Identification](https://github.com/LegacyNsfw/PcmHacks/wiki/PCM-Identification)
+* [512kb OS List](https://github.com/LegacyNsfw/PcmHacks/wiki/512kb-OS-List)
+* [PIDs](https://github.com/LegacyNsfw/PcmHacks/wiki/PIDs)
+* [Flex Fuel](https://github.com/LegacyNsfw/PcmHacks/wiki/Flex-Fuel)
+
 **Misc**
 
 * [Workbench Flashing](https://github.com/LegacyNsfw/PcmHacks/wiki/Workbench-Flashing)
@@ -23,10 +30,3 @@
 * [Random Notes](https://github.com/LegacyNsfw/PcmHacks/wiki/Notes)
 * [Random Links](https://github.com/LegacyNsfw/PcmHacks/wiki/Links)
 * [Project Home](https://github.com/LegacyNsfw/PcmHacks/)
-
-**PCM Hardware & Firmware**
-
-* [PCM Identification](https://github.com/LegacyNsfw/PcmHacks/wiki/PCM-Identification)
-* [512kb OS List](https://github.com/LegacyNsfw/PcmHacks/wiki/512kb-OS-List)
-* [PIDs](https://github.com/LegacyNsfw/PcmHacks/wiki/PIDs)
-* [Flex Fuel](https://github.com/LegacyNsfw/PcmHacks/wiki/Flex-Fuel)
