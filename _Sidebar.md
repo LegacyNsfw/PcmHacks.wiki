@@ -1,6 +1,6 @@
-**The Basics**
+**For Users**
 
-* [Wiki Home](https://github.com/LegacyNsfw/PcmHacks/wiki/) 
+* [Overview](https://github.com/LegacyNsfw/PcmHacks/wiki/) 
 * [Where do I start?](https://github.com/LegacyNsfw/PcmHacks/wiki/Getting-Started)
 * [How Tuning Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Tuning)
 * [Supported Devices](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices)
