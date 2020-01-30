@@ -14,4 +14,5 @@ Note that 1mb chips have the calibration spread across two blocks, so if you onl
 ?:?? means that I haven't tried it (I don't own an AVT) or I didn't take notes (AllPro).
 
 [1] This should be closer to 2x the 512kb read speed, so it will probably improve with more tuning of timeouts in the app.
+
 [2] This was originally 2:30, which is further evidence that timeouts need to be re-adjusted.
