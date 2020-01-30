@@ -5,7 +5,7 @@ ObdLink LX | 14:00 | ?:?? | 3:00 | expect 35-40 minutes
 AllPro | 8:00 | 25:00 [1] | 3:30 [2] | 18:20
 AVT | ?:?? | ?:?? | ?:?? | ???
 Xpro, Bluetooth | ?:?? | 5:17 | 0:37 | ?:??
-XPro, USB | 2:30 | 4:25 | 0:31 | 0:31
+XPro, USB | 2:30 | 4:25 | 0:31 | ?:??
 
 All times are MM:SS. And they're approximate. And some of them are from my memory, which might be faulty.
 
