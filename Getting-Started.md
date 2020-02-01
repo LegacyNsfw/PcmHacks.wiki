@@ -20,8 +20,6 @@ PCM Hammer will pull the code and data from your PCM, and Tuner Pro will edit th
 
 If you don't see an XDF for your operating system, try searching the web. And if you find one, please submit it to the repository to help anyone else who needs it.
 
-So that's how the tools work.
-
-You can learn a lot from forums like pcmhacking.net and gearhead-efi.com. Don't be afraid to ask questions!
+Also, can learn a lot from forums like pcmhacking.net and gearhead-efi.com. Don't be afraid to ask questions!
 
 If you would like a book to read, I highly recommend "Engine Management: Advanced Tuning" by Greg Banish.
