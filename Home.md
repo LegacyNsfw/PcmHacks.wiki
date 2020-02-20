@@ -6,9 +6,17 @@ It's free software that will allow you to read and/or modify the flash memory of
 
 It is primarily intended for people who want to tune their cars. However, the "clone" feature is also useful if you simply want to replace your PCM with a new one that already has the operating system that you need - you'll want to read the entire flash content from the old PCM, and write the parameter blocks to the new PCM. And maybe the calibration too, if you've had your PCM tuned.
 
+You will need a computer that runs Windows. 
+
 ### Where can I get it?
 
-Pick the most recent release from the list, here: https://github.com/LegacyNsfw/PcmHacks/releases
+Here: https://github.com/LegacyNsfw/PcmHacks/releases
+
+The most recent release will be at the top of that page.
+
+Click "Assets" (below the description of the release) and download the .zip file.   
+
+Extract the contents of the zip file, and run PcmHammer.exe or PcmLogger.exe.
 
 ### What else will I need?
 
