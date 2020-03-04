@@ -1,6 +1,5 @@
-** How do I create an XDF for my operating system? 
-
-How do I add new parameters to the XDF that already exists for my operating system? **
+**How do I create an XDF for my operating system?**
+**How do I add new parameters to the XDF that already exists for my operating system?**
 
 These are really the same question, and there are two ways to interpret the question:
 
@@ -24,11 +23,11 @@ IDA Pro is expensive because until recently it had no competitors. Ghidra just c
 
 If you want to jump head first into the very deep end of the pool, you might hunt down the tblu (table lookup) instruction documentation and figure out how to get Ghidra to support them. If you can figure that out, you're ready for anything. :)
 
-** Opening the .bin file for dissassembly **
+**Opening the .bin file for dissassembly**
 
 This section has not yet been written.
 
-** Bootstrapping the process with information from an XDF **
+**Bootstrapping the process with information from an XDF**
 
 If you're working with an operating system that already has an XDF, that will give you a big head start. I've written a script that will convert an XDF into a script that can be loaded into IDA, and it will label the memory addresses for all of the parametes and tables in the XDF. Another script will label the addresses of the functions that handle OBD2 PID requests. You can find both scripts here: https://github.com/LegacyNsfw/12593358
 
@@ -36,10 +35,10 @@ We need Ghidra versions of those scripts. Hopefully we'll have them around the t
 
 So you'll start with a disassembled operating system where a bunch of data addresses are labeled, and a little bit of code is labeled. Then you have to figured out what the rest of the code is doing, so that you can find the data that it uses, figure out what that data is for, and then put the addresses of the data into an XDF, with a useful name and description. The information in the existing XDFs provides a big head start. For example if you want to investigate the fueling code, you can start by finding the fueling table, then ask IDA/Ghidra to find the code that uses that table, and in that code you'll see references to related tables and constants from the XDF, so that's where you start your investigation.
 
-** Can you do this? Yes, you can. **
+**Can you do this? Yes, you can.**
 
 If you have experience writing software, you can pick this up pretty quickly. If you don't, this is something where learning-by-doing works just fine. Some of the folks who have made huge contributions to Subaru reverse engineering don't work in the software industry - they just got curious, got motivated, and got busy. Mostly this just takes perseverance.
 
-** What information will you need? **
+**What information will you need?**
 
 The assembly language instruction set used in our PCMs is called CPU32, and 99% of CPU32 is just the Motorola 68000 (aka 68k) instruction set, and you can find tons of reference material for 68k online, in PDF and/or web pages because it was widely used in the 1990s - early Macs, the Sega Genesis game console, Commodore Amiga, etc. The CPU32 extensions are also out there, at least in PDF form. You can also buy it in book form, though I'm not sure that was a great investment as I tend to just use web pages most of the time.
