@@ -24,6 +24,7 @@
 
 **Misc**
 
+* [Reverse Engineering](https://github.com/LegacyNsfw/PcmHacks/wiki/Reverse-Engineering)
 * [Workbench Flashing](https://github.com/LegacyNsfw/PcmHacks/wiki/Workbench-Flashing)
 * [AllPro Firmware](https://github.com/LegacyNsfw/PcmHacks/wiki/AllPro)
 * [Read/Write Times](https://github.com/LegacyNsfw/PcmHacks/wiki/Read-And-Write-Times)
