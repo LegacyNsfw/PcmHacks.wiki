@@ -12,7 +12,9 @@ Please submit your changes to the XDF repository so that everyone else can benef
 
 This is reverse engineering, and yes this is where tools like IDA Pro and Ghidra come in. You can do this without them, using a disassembler that just spits out chunks for assembly language when you give it a file and an address to start from, but interactive tools (IDA Pro, Ghidra) make the job far easier. And even with those tools, reverse engineering is a lot of work.
 
-**Start with a standard operating system if possible.**  If you are not currently using operating system 12212156 (for P01 PCMs), or 12587603 (for P59 PCMs), I suggest using HPT or EFILive to copy your current tune over to one of those operating systems before you start. Do not copy your tune to a custom operating system (COS) if you want to contribute to the open source XDFs. Custom operating systems contain features that belong to HPTuners and EFI Live, and we don't want the open source project to be tainted with their intellectual property.
+**Start with a standard operating system if possible.**  
+
+If you are not currently using operating system 12212156 (for P01 PCMs), or 12587603 (for P59 PCMs), I suggest using HPT or EFILive to copy your current tune over to one of those operating systems before you start. Do not copy your tune to a custom operating system (COS) if you want to contribute to the open source XDFs. Custom operating systems contain features that belong to HPTuners and EFI Live, and we don't want the open source project to be tainted with their intellectual property.
 
 (If you need the features of a COS, you should either buy their products or help to create open-source equivalents.)
 
