@@ -22,6 +22,10 @@ Extract the contents of the zip file, and run PcmHammer.exe or PcmLogger.exe.
 
 You'll need an OBD2 interface that supports J1850 VPW communications (J1850 VPW is the OBD2 variant used by the PCMs that the app supports). [Click here for a list of supported devices.](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices) Or click the "Supported Devices" link in the sidebar.
 
+You'll need a copy of Tuner Pro, so that you can edit the tune. You can get Tuner Pro from http://tunerpro.net
+
+You'll need an XDF file that tells Tuner Pro where to find the parameters and tables in your PCM's operating system. PCM Hammer will show you the PCM's "operating system ID," and you can get XDF files from https://github.com/BoredTruckOwner/LS_Based_Engine_Repository
+
 ### Where can I connect with the community of PCM Hammer users?
 
 Please see the PcmHacking.Net forum, specifically the GM sub-forum, here: https://pcmhacking.net/forums/viewforum.php?f=42
