@@ -4,8 +4,8 @@ List of devices:
 1. AllPro
 1. ScanTool SX
 1. ScanTool LX
-1. ScanTool MX
-1. ScanTool MX+
+1. ScanTool MX ?? (not tested yet)
+1. ScanTool MX+ ?? (not tested yet)
 1. AVT
 1. J2534 - we need a 'reference' device, perhaps the VCX Nano?
 
