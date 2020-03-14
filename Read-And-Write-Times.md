@@ -1,7 +1,7 @@
-Device | 512k Read | 1mb Read | 96kb Calibration Write | 512k Write
----|---|---|---|---
+Device | 512k Read | 1mb Read | 96kb Calibration Write | 512k Write | 1mb write
+---|---|---|---|---|---
 ObdLink SX | 30:00 | ?:?? | 4:30 | expect over an hour
-ObdLink LX | 14:00 | ?:?? | 3:00 | expect 35-40 minutes
+ObdLink LX | 14:00 | ?:?? | 1:12 | expect 35-40 minutes | 14:50
 AllPro | 8:00 | 25:00 [1] | 3:30 [2] | 18:20
 AVT | ?:?? | ?:?? | ?:?? | ???
 Xpro, Bluetooth | ?:?? | 5:17 | 0:37 | ?:??
