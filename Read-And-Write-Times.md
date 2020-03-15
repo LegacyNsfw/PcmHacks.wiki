@@ -11,7 +11,7 @@ All times are MM:SS. And they're approximate. And some of them are from my memor
 
 Note that 1mb chips have the calibration spread across two blocks, so if you only change one of them, that will cut the calibration write time roughly in half.
 
-?:?? means that I haven't tried it (I don't own an AVT) or I didn't take notes (AllPro).
+?:?? means that I haven't tried it (I don't own an AVT) or I didn't take notes.
 
 [1] This should be closer to 2x the 512kb read speed, so it will probably improve with more tuning of timeouts in the app.
 
