@@ -18,4 +18,4 @@ There are no ELM / ELM 327 devices in this list.
 
 Unfortunately there are so many low-quality knock-offs that it has become hard to find a good one, so we haven't tested with any. If you find one that works, let us know by filing an issue above. 
 
-Be sure to indicate exactly who made the device you're using, and what model it is, and where you bought it, so that other people will have a good chance of getting exactly the same device.  If you report that "it works with an ELM 327 that I bought on ebay," that won't actually help anyone. Ebay is not a manufacturer. The app **won't** work with other ELM 327 devices that are being sold on ebay.
+Be sure to indicate exactly who made the device you're using, and what model it is, and where you bought it, so that other people will have a good chance of getting exactly the same device.  If you report that "it works with an ELM 327 that I bought on ebay," that won't actually help anyone. Ebay is not a manufacturer. The app **won't** work with other ELM 327 devices that are being sold on ebay, so if you have something that works, people need to know the specific make and model that you've got.
