@@ -1,0 +1,17 @@
+# The problem
+
+You can only tune your PCM if you have an operating system that has an XDF.
+
+XDFs are only available for a few operating systems.
+
+# The solution
+
+Change to an operating system that does have an XDF.
+
+For the P01, use 12212156.
+
+For the P59, use 12587603.
+
+Both of these operating systems have good XDF support, and both are available in every combination of throttle type (DBW, DBC) and transmission type (6MT, 4L60E, 4L80E). For that reason, these operating systems will probably be the first, and possibly be the only, to get hacks in the future (2-step, flat-foot-shift, boost, etc).
+
+If you don't have an XDF for your existing OS, you'll have to tune the new OS from scratch. Or, consider paying someone with HPTuners or EFILive to copy your existing tune into one of the operating systems above.
