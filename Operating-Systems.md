@@ -15,3 +15,11 @@ For the P59, use 12587603.
 Both of these operating systems have good XDF support, and both are available in every combination of throttle type (DBW, DBC) and transmission type (6MT, 4L60E, 4L80E). For that reason, these operating systems will probably be the first, and possibly be the only, to get hacks in the future (2-step, flat-foot-shift, boost, etc).
 
 If you don't have an XDF for your existing OS, you'll have to tune the new OS from scratch. Or, consider paying someone with HPTuners or EFILive to copy your existing tune into one of the operating systems above.
+
+All P01 PCMs will work for both throttle-by-wire and cable throttles, however that is not the case for all P59 PCMs. All P59 PCMs will work with electronic throttles, however cable throttles require IAC drivers, which are only present in the following:
+
+Model Year | Service Number | Hardware Number
+---|---|---
+2003 | 12576106 | 12570558 
+2004 | 12586243 | 12583659 
+2005-2006 | 12589462 | 12589161 
