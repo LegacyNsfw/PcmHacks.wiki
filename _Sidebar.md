@@ -5,6 +5,7 @@
 * [How Tuning Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Tuning)
 * [Supported Devices](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices)
 * [Download](https://github.com/LegacyNsfw/PcmHacks/releases)
+* [Operating Systems](https://github.com/LegacyNsfw/PcmHacks/wiki/Operating-Systems)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
 * [Acknowledgements](https://github.com/LegacyNsfw/PcmHacks/wiki/Acknowledgements)
 
