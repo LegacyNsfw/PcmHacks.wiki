@@ -8,8 +8,9 @@ XDFs are only available for a few operating systems.
 
 Change to an operating system that does have an XDF.
 
-For the P01, 12212156 is probably the best supported OS (DBW/DBC, MT/AT). But it doesn't do flex-fuel.
-For the P01, 12216125 supports flex-fuel, but I don't know which DBW/DBC or MT/AT options exist.
+For the P01, 12212156 is probably the best supported OS (DBW/DBC, MT/AT). But it doesn't do flex-fuel. This was used in many different vehicles.
+
+For the P01, 12216125 supports flex-fuel, but I don't know which DBW/DBC or MT/AT options exist. This was used in the 2002 Tahoe that had flex-fuel from the factory.
 
 For the P59, use 12587603. It supports everything,
 
