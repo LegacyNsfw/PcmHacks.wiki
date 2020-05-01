@@ -8,11 +8,14 @@ XDFs are only available for a few operating systems.
 
 Change to an operating system that does have an XDF.
 
-For the P01, use 12212156.
+For the P01, 12212156 is probably the best supported OS (DBW/DBC, MT/AT). But it doesn't do flex-fuel.
+For the P01, 12216125 supports flex-fuel, but I don't know which DBW/DBC or MT/AT options exist.
 
-For the P59, use 12587603.
+For the P59, use 12587603. It supports everything,
 
-Both of these operating systems have good XDF support, and both are available in every combination of throttle type (DBW, DBC) and transmission type (6MT, 4L60E, 4L80E). For that reason, these operating systems will probably be the first, and possibly be the only, to get hacks in the future (2-step, flat-foot-shift, boost, etc).
+The 12212156 and 12587603 operating systems have good XDF support, and both are available in every combination of throttle type (DBW, DBC) and transmission type (6MT, 4L60E, 4L80E). For that reason, these operating systems will probably be the first, and possibly be the only, to get hacks in the future (2-step, flat-foot-shift, boost, etc). 
+
+However 12216125 might end up being a better option than 12212156 if it can be found in all combinations.
 
 If you don't have an XDF for your existing OS, you'll have to tune the new OS from scratch. Or, consider paying someone with HPTuners or EFILive to copy your existing tune into one of the operating systems above.
 
