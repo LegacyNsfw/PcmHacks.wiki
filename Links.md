@@ -10,4 +10,7 @@
 
 [OBD2 PIDs and conversion information](http://www.totalcardiagnostics.com/support/Knowledgebase/Article/View/104/0/obd2-pids-for-programmers-technical) -- Because it helps with reverse engineering, and the next thing on the to-do list is a data logger.
 
+[VPW protocol details](http://www.fastfieros.com/tech/vpw_communication_protocol.htm) -- This was very helpful in the early days of the project.
+
 [Where you once could get an AllPro USB adapter.](http://obddiag.net/allpro.html) -- For a while it seemed that these were the best hardware to use with PCM Hammer. And then they went out of production.  :(
+
