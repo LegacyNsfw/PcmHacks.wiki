@@ -1,4 +1,4 @@
-When PCM Hammer starts up, it will fetch updated help files and a welcome message from GitHub. No personal information is sent in the request.
+When PCM Hammer starts up, it will fetch an updated help file and a welcome message from GitHub. No personal information is sent in the request.
 
 The help-file request is done in order to provide users with updated content.
 
