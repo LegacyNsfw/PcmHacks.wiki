@@ -31,4 +31,6 @@
 * [Read/Write Times](https://github.com/LegacyNsfw/PcmHacks/wiki/Read-And-Write-Times)
 * [Random Notes](https://github.com/LegacyNsfw/PcmHacks/wiki/Notes)
 * [Random Links](https://github.com/LegacyNsfw/PcmHacks/wiki/Links)
+* [Privacy Policy](https://github.com/LegacyNsfw/PcmHacks/wiki/Privacy-Policy)
 * [Project Home](https://github.com/LegacyNsfw/PcmHacks/)
+
