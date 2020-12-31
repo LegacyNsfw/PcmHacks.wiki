@@ -4,13 +4,21 @@ Everything written in this entire wiki is based on observations. Nothing here sh
 
 ### PCM Types
 
-The 411 PCM was used from 1999-2002 in many GM cars and trucks, and into 2003 in Corvettes. It has 512kb of flash memory. 
+Family | Flash Memory | Years | Part numbers
+---|---|---|---
+P01 | 512kb | 1999-2000 | 896
+P01 | 512kb | 2001-2003 | 411
+P59 | 1024kb | 2003-2007 | Various
 
-The 896 PCM is essentially the same but with 1024kb of flash memory (1 megabyte). 
+Note that different models switched PCM types in different years.
+
+The P01 PCMs have red and blue connectors.
+
+The P59 PCMs have green and blue connectors.
 
 ### Mixing and matching
 
-An operating system from a 411 PCM can usually be flashed onto an 896 PCM. In some cases the serial number and VIN will be corrupted, but this can usually be fixed with Pete's Android app.
+An operating system from a 411 PCM can usually be flashed onto an 896 PCM. In some cases the serial number and VIN will be corrupted, but this can usually be fixed.
 
 Flashing an 896 operating system onto a 411 PCM usually works when done as part of a complete rewrite of the flash chip, however if you flash the operating system alone, that is likely to leave the 411 unusable without hardware hacking.
 
