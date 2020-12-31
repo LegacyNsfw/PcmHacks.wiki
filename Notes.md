@@ -36,4 +36,4 @@ Note that 512kb PCBs look *slightly* different, but the workaround is still the 
 
 ### Credit
 
-Thank PeteS160 from LS1Tech for this information.
+Thank PeteS160 from LS1Tech and various folks on Facebook for this information.
