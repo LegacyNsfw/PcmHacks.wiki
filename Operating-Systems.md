@@ -36,11 +36,11 @@ For bin and XDF files, see [this section of Snoman's repository.](https://github
 
 For XDF files, see [this section of BoredTruckOwner's repository](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.XDF%20Files/P59_1Mb). For bin files, see [this section of BoredTruckOwner's repository.](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.BIN%20Files/P59_1Mb/Stock/2004/Supoorted_OS/OS_12587603)
 
-### Changing operating systems
+### Stay with one of these two (maybe three) operating systems
 
 The 12212156 and 12587603 operating systems have good XDF support, and both are available in every combination of throttle type (DBW, DBC) and transmission type (6MT, 4L60E, 4L80E). For that reason, these operating systems will probably be the first, and possibly be the only, to get hacks in the future (2-step, flat-foot-shift, boost, etc). 
 
-12216125 _might_ end up being a better option than 12212156 but it might not. GM probably had to make some trade-offs to fit flex-fuels support into 512kb of memory. It is not yet know whether it 2156 can support all combinations of transmission types and throttle body types.
+12216125 _might_ end up being a better option than 12212156 but it might not. GM probably had to make some trade-offs to fit flex-fuels support into 512kb of memory. It is not yet know whether it 2156 can support all combinations of transmission types and throttle body types. I wish we knew everything and had all of the answers, but that's going to take some time. And some volunteers from the community (hint, hint).
 
 If you change to any other operating system, you are probably going down a dead end. Please don't. Those of us who can create custom operating systems are going to focus our efforts on the operating systems that can help the largest number of people: 2156, 7603, _maybe_ 6125.
 
