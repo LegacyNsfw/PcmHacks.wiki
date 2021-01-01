@@ -8,15 +8,43 @@ XDFs are only available for a few operating systems.
 
 Change to an operating system that does have an XDF.
 
-For the P01, 12212156 is probably the best supported OS (DBW/DBC, MT/AT). But it doesn't do flex-fuel. This was used in many different vehicles.
+### For P01 (512kb) PCMs in vehicles that do not need Flex-Fuel
 
-For the P59, use 12587603. It supports everything,
+Operating system 12212156 will work for any vehicle (DBW/DBC, MT/AT). 
+
+You can find a few versions of this operating system, and a few XDFs, in [this section of Snoman's Git repository](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P01/Software/12212156_Operating_System) 
+
+BoredTruckOwner also has a Git repository, with bin files [here](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.BIN%20Files/P01_512Kb/Stock/2002/Supported_OS/OS_12212156) and an XDF file [here](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.XDF%20Files/P01_512Kb)
+
+### For P01 PCMs in vehicles that DO need Flex-Fuel
+
+Warning: This is still new and unproven. 
+
+The only operating system for P01 PCMs that supports Flex-Fuel is 12216125.
+
+There are a few bin files in [this section of Snoman's repo](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P01/Software/12216125_Operating_System), along with some XDFs that apparently have not been verified by the community yet.
+
+There are also bin files - but no XDFs - in [this section of BoredTruckOwner's repo](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.BIN%20Files/P01_512Kb/Stock/2002/Unsupported_OS/OS_1226125)
+
+### For P59 PCMs
+
+For the P59, use operating system 12587603. It supports everything,
+
+For bin and XDF files, see [this section of Snoman's repository.](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P59/Software/12587603_Operating_System)
+
+For XDF files, see [this section of BoredTruckOwner's repository](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.XDF%20Files/P59_1Mb). For bin files, see [this section of BoredTruckOwner's repository.](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.BIN%20Files/P59_1Mb/Stock/2004/Supoorted_OS/OS_12587603)
+
+### Changing operating systems
 
 The 12212156 and 12587603 operating systems have good XDF support, and both are available in every combination of throttle type (DBW, DBC) and transmission type (6MT, 4L60E, 4L80E). For that reason, these operating systems will probably be the first, and possibly be the only, to get hacks in the future (2-step, flat-foot-shift, boost, etc). 
 
-(12216125 _might_ end up being a better option than 12212156 if it someone creates an XDF for it, and if can be used with drive-by-wire vehicles. But neither of those are guaranteed to happen.)
+12216125 _might_ end up being a better option than 12212156 but it might not. GM probably had to make some trade-offs to fit flex-fuels support into 512kb of memory. It is not yet know whether it 2156 can support all combinations of transmission types and throttle body types.
 
-If you don't have an XDF for your existing OS, you'll have to tune the new OS from scratch. Or, consider paying someone with HPTuners or EFILive to copy your existing tune into one of the operating systems above.
+If you change to any other operating system, you are probably going down a dead end. Please don't. Those of us who can create custom operating systems are going to focus our efforts on the operating systems that can help the largest number of people: 2156, 7603, _maybe_ 6125.
+
+Note that if you don't have an XDF for your vehicle's current operating system, and you want to use free tools like PCM Hammer and LS Droid, the lack of XDF means you'll have to tune the new OS from scratch. Or, consider paying someone with HPTuners or EFILive to copy your existing tune into one of the operating systems above.
+
+### Hardware compatibility
 
 All P01 PCMs will work for both throttle-by-wire and cable throttles, however that is not the case for all P59 PCMs. All P59 PCMs will work with electronic throttles, however cable throttles require IAC drivers, which are only present in the following:
 
