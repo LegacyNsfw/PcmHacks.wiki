@@ -8,6 +8,8 @@ XDFs are only available for a few operating systems.
 
 Change to an operating system that does have an XDF.
 
+Changing operating systems is a bit tedious, but you'll only have to do it once...
+
 ### For P01 (512kb) PCMs in vehicles that do not need Flex-Fuel
 
 Operating system 12212156 will work for any vehicle (DBW/DBC, MT/AT). 
