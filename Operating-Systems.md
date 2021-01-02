@@ -30,7 +30,9 @@ There are also bin files - but no XDFs - in [this section of BoredTruckOwner's r
 
 ### For P59 PCMs
 
-For the P59, use operating system 12587603. It supports everything,
+For the P59, use operating system 12587603. It supports cable throttles and DBW hardware (pedal, TAC, throttle body) for model years up to 2005. 
+
+But note that for 2006 and 2007 DBW vehicles, compatibility is unknown at this time. Swapping the DBW hardware from 2001-2005 vehicle might make this OS work in a 2006-2007 DBW vehicle, but I'm not certain of that. If you have tried, please contact me on Facebook (Nate Saforverk).
 
 For bin and XDF files, see [this section of Snoman's repository.](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P59/Software/12587603_Operating_System)
 
@@ -55,3 +57,5 @@ Model Year | Service Number | Hardware Number
 2003 | 12576106 | 12570558 
 2004 | 12586243 | 12583659 
 2005-2006 | 12589462 | 12589161 
+
+Also note that the TAC modules used in 2006/2007 vehicles will not work with the 7603 operating system (which was released in 2004). 
