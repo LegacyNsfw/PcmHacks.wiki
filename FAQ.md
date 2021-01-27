@@ -1,4 +1,4 @@
-**Where can I find an XDF for my operating system**
+**Where can I find an XDF for my operating system?**
 
 There are two repositories of XDF files on GitHub.
 
