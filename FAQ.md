@@ -1,3 +1,21 @@
+**Where can I find an XDF for my operating system**
+
+There are two repositories of XDF files on GitHub.
+
+In Snoman002's repository, look in the P01 and P59 subdirectories, because those are the PCMs that that PCM Hammer supports:
+
+https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors
+
+BoredTruckOwner's repository only contains P01 and P59 operating systems:
+
+https://github.com/BoredTruckOwner/LS_Based_Engine_Repository
+
+**What if I can't find an XDF for my operating system?**
+
+You should probably switch operating systems. Please see this wiki page for details:
+
+https://github.com/LegacyNsfw/PcmHacks/wiki/Operating-Systems
+
 **WTF?!?! My car won't start!?!?!**
 
 Don't panic. In most cases everything will return to normal after a minute or so. However, in some cases the PCM will need to be rebooted by pulling the fuse. (Merely turning off the ignition will not suffice, because the PCM will still be powered by the battery.)
