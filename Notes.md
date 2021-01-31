@@ -37,3 +37,9 @@ Note that 512kb PCBs look *slightly* different, but the workaround is still the 
 ### Credit
 
 Thank PeteS160 from LS1Tech and various folks on Facebook for this information.
+
+### A brief note about Araxis merge
+
+Araxis provides no-cost licenses for their diff/merge tools to open source developers.
+
+[Click here for details.](https://www.araxis.com/buy/open-source)
