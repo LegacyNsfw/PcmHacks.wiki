@@ -6,11 +6,4 @@ https://ls1tech.com/forums/pcm-diagnostics-tuning/1734778-gen-iii-flex-fuel-writ
 
 One of the key things is operating system ID 12216125. This was used in the 2002 Tahoe, which had Flex-Fuel capability from the factory. 
 
-A .bin file is available here: 
-
-http://www.gearhead-efi.com/Fuel-Injection/showthread.php?1513-2002-TunerPro-Bin-Files
-
-I don't know of an XDF for this operating system yet, but I've heard that the 1220288 is similar, and that can be found here:
-
-http://www.gearhead-efi.com/Fuel-Injection/showthread.php?2386-TunerPro-XDF-for-0411-LS1-PCM-Project!
-
+There are a few bin files in [this section of Snoman's repo](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P01/Software/12216125_Operating_System), along with some XDFs. One of the XDFs is tiny (it contains only one parameter) but the other appears to be complete. I haven't tried tuning with these files, so I can't say anything with certainty, but I'd love to hear from anyone who tries it.
