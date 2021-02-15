@@ -24,7 +24,7 @@ Warning: This is still new and unproven.
 
 The only operating system for P01 PCMs that supports Flex-Fuel is 12216125.
 
-There are a few bin files in [this section of Snoman's repo](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P01/Software/12216125_Operating_System), along with some XDFs that apparently have not been verified by the community yet.
+There are a few bin files in [this section of Snoman's repo](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P01/Software/12216125_Operating_System), along with some XDFs. One of the XDFs is tiny (it contains only one parameter) but the other appears to be complete. I haven't tried tuning with these files, so I can't say anything with certainty, but I'd love to hear from anyone who tries it.
 
 There are also bin files - but no XDFs - in [this section of BoredTruckOwner's repo](https://github.com/BoredTruckOwner/LS_Based_Engine_Repository/tree/master/.BIN%20Files/P01_512Kb/Stock/2002/Unsupported_OS/OS_1226125)
 
