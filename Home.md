@@ -1,10 +1,10 @@
 ### What is PCM Hammer?
 
-It's free software that will allow you to read and/or modify the flash memory of a General Motors Powertrain Control Module (PCM) from the late 1990s through middle 2000s. It is relatively new and untested, so be careful with it.
+It's free software that will allow you to read and/or modify the flash memory of a General Motors Powertrain Control Module (PCM) from the late 1990s through middle 2000s. It was developed and tested by volunteers and hobbyists, so be careful with it.
 
 ### Who is it for?
 
-It is primarily intended for people who want to tune their cars. However, the "clone" feature is also useful if you simply want to replace your PCM with a new one that already has the operating system that you need - you'll want to read the entire flash content from the old PCM, and write the parameter blocks to the new PCM. And maybe the calibration too, if you've had your PCM tuned.
+It is primarily intended for people who want to tune their cars. However, it is also useful if you simply want to replace your PCM with a new one that already has the operating system that you need - you'll want to read the entire contents of the flash chip from the old PCM, and overwrite the entire flash chip in the new PCM.
 
 You will need a computer that runs Windows. 
 
@@ -24,11 +24,14 @@ You'll need an OBD2 interface that supports J1850 VPW communications (J1850 VPW 
 
 You'll need a copy of Tuner Pro, so that you can edit the tune. You can get Tuner Pro from http://tunerpro.net
 
-You'll need an XDF file that tells Tuner Pro where to find the parameters and tables in your PCM's operating system. PCM Hammer will show you the PCM's "operating system ID," and you can get XDF files from https://github.com/BoredTruckOwner/LS_Based_Engine_Repository
+You'll need an XDF file that tells Tuner Pro where to find the parameters and tables in your PCM's operating system. PCM Hammer will show you the PCM's "operating system ID," and you can often find a corresponding XDF file in https://github.com/BoredTruckOwner/LS_Based_Engine_Repository or in https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors
 
 ### Where can I connect with the community of PCM Hammer users?
 
 Please see the PcmHacking.Net forum, specifically the GM sub-forum, here: https://pcmhacking.net/forums/viewforum.php?f=42
+
+There's also a Facebook page: https://www.facebook.com/PcmHammer/
+And a Facebook group: https://www.facebook.com/groups/PcmHammerUsers/
 
 ### What do the buttons do?
 
