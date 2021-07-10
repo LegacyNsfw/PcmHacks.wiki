@@ -3,7 +3,7 @@
 * [Overview](https://github.com/LegacyNsfw/PcmHacks/wiki/) 
 * [Where do I start?](https://github.com/LegacyNsfw/PcmHacks/wiki/Getting-Started)
 * [How Tuning Works](https://github.com/LegacyNsfw/PcmHacks/wiki/Tuning)
-* [Supported PCMs And Vehicles](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedPcms)
+* [Supported PCMs And Vehicles](https://github.com/LegacyNsfw/PcmHacks/wiki/Supported-Pcms)
 * [Supported Interfaces](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices)
 * [Download](https://github.com/LegacyNsfw/PcmHacks/releases)
 * [Operating Systems](https://github.com/LegacyNsfw/PcmHacks/wiki/Operating-Systems)
