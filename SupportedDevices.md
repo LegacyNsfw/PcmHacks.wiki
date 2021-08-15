@@ -12,7 +12,9 @@ As of August 2021, the following devices are supported, with the following known
 
     However, once in a while the PCM will need to be rebooted by pulling the fuse. (Merely turning off the ignition will not suffice, because the PCM will still be powered by the battery.)
 
-* Any J2534 device - In theory, any of them should work. We've only tested with the VxDiag VCX Nano, which is available for about $125 on Amazon.  There are two or three versions, make you sure you get the one that is compatible with General Motors vehicles.
+* Any J2534 device - In theory, any of them should work, however there seems to be a conflict between the Windows Store and some J2534 device drivers, so you may need to get PCM Hammer / PCM Logger from the .zip file releases rather than from the Windows Store. Some J2534 devices do work with the Windows Store, for example the Bosch MDI2 (there are mixed reports regarding Bosch MDI2 clones, however).
+
+The VxDiag VCX Nano is J2534 devices, available for about $125 on Amazon, which many people are using. There are two or three versions of the VCX Nano - make you sure you get the one that is compatible with General Motors vehicles. You will need to get PCM Hammer / PCM Logger via .zip file in order to use them with the VCX Nano. 
 
 There are no ELM / ELM 327 devices in this list. 
 
