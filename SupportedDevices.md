@@ -1,8 +1,8 @@
-As of March 2020, the following devices are supported, with the following known issues:
+As of August 2021, the following devices are supported, with the following known issues:
 
-* OBDX Pro VT - This device is the brain-child of two PCM Hammer collaborators (Tazzi & PeteS) who thought they could build something with the high speed of an AVT or J2534 device, at the price point of an ObdLink device. Fortunately for the rest of us, they were right.  You can buy one here: http://obdxpro.com
+* OBDX Pro VT - This device is the brain-child of two PCM Hammer collaborators (Tazzi & PeteS) who thought they could build something with the high speed of an AVT or J2534 device, at the price point of an ObdLink device. And that's exactly what they did. They are for sale here: http://obdxpro.com but supply-chain issues mean that they arrive in batches, which sell out quickly. Consider getting onto the waiting list now, and buying one of the devices below while you wait.
 
-* ObdLink ScanTool LX (preferred) or MX+ or SX (both slow, but they do work) - These devices are supported, however they do not support high speed / 4X communications, so a full read of a 512kb PCM will take roughly 30 minutes. That's long enough that we advise using a Battery Tender or similar device to ensure that your battery doesn't die. However these devices are inexpensive and readily available. (To be clear, the ScanTool MX+ is supported, the MX (without plus) is not supported.)
+* ObdLink ScanTool LX (preferred) or MX+ or SX (both slow, but they do work) - These devices are supported, however they do not support high speed / 4X communications, so a full read of a 512kb PCM will take roughly 30 minutes (longer with the SX). That's long enough that we advise using a Battery Tender or similar device to ensure that your battery doesn't die. However these devices are inexpensive and readily available. (To be clear, the ScanTool MX+ is supported, the MX (without plus) is not supported.)
 
 * AVT 852 - These devices are fully supported, and the only drawbacks are the price and the process of acquiring one. They cost about $275 and are only available from the manufacturer, and the manufacturer does not have an online store so you have to email them.
 
@@ -12,7 +12,7 @@ As of March 2020, the following devices are supported, with the following known 
 
     However, once in a while the PCM will need to be rebooted by pulling the fuse. (Merely turning off the ignition will not suffice, because the PCM will still be powered by the battery.)
 
-* Any J2534 device - In theory, any of them should work. We've only tested with the VxDiag GDS2, which is available for about $125 on Amazon. 
+* Any J2534 device - In theory, any of them should work. We've only tested with the VxDiag VCX Nano, which is available for about $125 on Amazon.  There are two or three versions, make you sure you get the one that is compatible with General Motors vehicles.
 
 There are no ELM / ELM 327 devices in this list. 
 
