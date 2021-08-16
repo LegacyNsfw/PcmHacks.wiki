@@ -24,7 +24,15 @@ You'll need an OBD2 interface that supports J1850 VPW communications (J1850 VPW 
 
 You'll need a copy of Tuner Pro, so that you can edit the tune. You can get Tuner Pro from http://tunerpro.net
 
-You'll need an XDF file that tells Tuner Pro where to find the parameters and tables in your PCM's operating system. PCM Hammer will show you the PCM's "operating system ID," and you can often find a corresponding XDF file in https://github.com/BoredTruckOwner/LS_Based_Engine_Repository or in https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors
+You'll need an XDF file that tells Tuner Pro where to find the parameters and tables in your PCM's operating system. 
+
+PCM Hammer will show you the PCM's "operating system ID," and you can often find a corresponding XDF file in one of these repositories:
+
+https://github.com/BoredTruckOwner/LS_Based_Engine_Repository 
+
+https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors
+
+Every PCM operating system requires a unique XDF file - do not use an XDF file that was created for a different operating system! If there is no XDF for your PCM's operating system, you will need to switch operating systems. See [this wiki page](https://github.com/LegacyNsfw/PcmHacks/wiki/Operating-Systems) for more information about upgrading to a supported operating system.
 
 ### Where can I connect with the community of PCM Hammer users?
 
