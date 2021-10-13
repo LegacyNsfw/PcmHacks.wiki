@@ -17,6 +17,7 @@
 * [Onboarding](https://github.com/LegacyNsfw/PcmHacks/wiki/Onboarding)
 * [Release Checklist](https://github.com/LegacyNsfw/PcmHacks/wiki/Release-Checklist)
 * [BDM](https://github.com/LegacyNsfw/PcmHacks/wiki/BDM)
+* [New PCMs](https://github.com/LegacyNsfw/PcmHacks/wiki/Supporting-New-PCMs)
 
 **PCM Hardware & Firmware**
 
