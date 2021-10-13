@@ -2,7 +2,7 @@ In theory, PCM Hammer can be extended to support other GM PCMs, perhaps even Saa
 
 But it will take a lot of research, trial-and-error, and software development to make it happen. The VpwExplorer app can be used as a testbed for experimental code that might help with your research.
 
-## Basic Steps
+# Basic Steps
 
 ### Establish communication with the PCM
 
@@ -20,7 +20,7 @@ In order to know if your kernel is executing, you'll need to have kernel code th
 
 Add code to read the contents of the EEPROM. Add code to write to the EEPROM.
 
-## Questions that will come up
+# Questions that will come up
 
 ### Unlocking with the seed/key algorithm.
 
