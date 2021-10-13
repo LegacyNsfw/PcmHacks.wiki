@@ -22,7 +22,7 @@ Add code to read the contents of the EEPROM. Add code to write to the EEPROM.
 
 # Questions that will come up
 
-### Unlocking with the seed/key algorithm.
+### What is the seed/key algorithm?
 
 In the PcmLibrary\Misc\KeyAlgorithm.cs file you'll find 256 GM seed-key functions, and an API to use them. Try all 256, and see if one of them unlocks your PCM. If it does, great. If it doesn't, you'll just have to try every possible key value, which could take a while. 
 
