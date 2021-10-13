@@ -2,6 +2,11 @@ In theory, PCM Hammer can be extended to support other GM PCMs, perhaps even Saa
 
 But it will take a lot of research, trial-and-error, and software development to make it happen. The VpwExplorer app can be used as a testbed for experimental code that might help with your research.
 
+You can get a big head start (in fact, this might be a prerequisite) by obtaining the raw firmware from the PCM you want to support. If you're lucky, there might be a file somewhere on the internet already. If you're not lucky, find out what it would take to desolder the flash chip and dump the contents to a file using your PC. You're probably going to need to reverse engineer some of it:
+* the code that sends and receives messages over the VPW bus
+* the code that writes data to RAM and executes it
+* the code that writes data to flash memory (to store OBD2 fault information)
+
 # Basic Steps
 
 ### Establish communication with the PCM
