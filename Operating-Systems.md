@@ -1,14 +1,24 @@
 # The problem
 
-You can only tune your PCM if you have an operating system that has an XDF.
+You can only tune your PCM if you have an operating system that has an XDF file available. The XDF tells Tuner Pro (or whatever tuning app you're using) which values in the bin file are used for which purposes, so that you can view and edit those values.
 
-XDFs are only available for a few operating systems.
+But XDFs are only available for a few operating systems.  If your PCM has an operating system that has an XDF, then you just get the XDF from one of the repositories here on GitHub, tell Tuner Pro to use it, and you're ready to rock.
+
+If your PCM does not have an XDF available for it, then you have a problem.
 
 # The solution
 
-Change to an operating system that does have an XDF.
+Change to an operating system that does have an XDF. Changing operating systems is a bit tedious, but you'll only have to do it once.
 
-Changing operating systems is a bit tedious, but you'll only have to do it once...
+First, find a bin file for the operating system that you want to change to, and get a version of that operating system that matches you're vehicle's configuration. In particular, make sure that the operating system matches your throttle type (drive-by-wire or cable) and transmission type (manual, 4L60E, 4L80E). There are repositories of bin files here on GitHub, and you'll find links to them below.
+
+Second, make sure that PCM Hammer has a good connection to your PCM, and get a backup of the operating system that's on your PCM. Just tell PCM Hammer to read the entire bin from your PCM. This can take a while, but you'll only need to do it once. 
+
+Third, write the new bin file to your PCM. This will take just as long, but again you'll only need to do it once.
+
+After switching operating systems, future changes will only require changing the calibration segment of the flash chip, which takes only a fraction of the time of rewriting the entire flash ship.
+
+# Which operating system should you use?
 
 ### For P01 (512kb) PCMs in vehicles that do not need Flex-Fuel
 
