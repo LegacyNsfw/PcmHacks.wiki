@@ -7,6 +7,7 @@
 * [Supported Interfaces](https://github.com/LegacyNsfw/PcmHacks/wiki/SupportedDevices)
 * [Download](https://github.com/LegacyNsfw/PcmHacks/releases)
 * [Operating Systems](https://github.com/LegacyNsfw/PcmHacks/wiki/Operating-Systems)
+* [.bin and XDF Repositories](https://github.com/LegacyNsfw/PcmHacks/wiki/.bin-and-XDF-Repositories)
 * [Logger XML Files](https://github.com/LegacyNsfw/PcmHacks/wiki/Logger-XML-Files)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
 * [Acknowledgements](https://github.com/LegacyNsfw/PcmHacks/wiki/Acknowledgements)
