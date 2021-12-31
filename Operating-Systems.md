@@ -32,7 +32,7 @@ BoredTruckOwner also has a Git repository, with bin files [here](https://github.
 
 Warning: This is still new and unproven. 
 
-The only operating system for P01 PCMs that supports Flex-Fuel is 12216125.
+The only supported operating system for P01 PCMs that supports Flex-Fuel is 12216125.
 
 There are a few bin files in [this section of Snoman's repo](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P01/Software/12216125_Operating_System), along with some XDFs. One of the XDFs is tiny (it contains only one parameter) but the other appears to be complete. I haven't tried tuning with these files, so I can't say anything with certainty, but I'd love to hear from anyone who tries it.
 
@@ -42,7 +42,7 @@ There are also bin files - but no XDFs - in [this section of BoredTruckOwner's r
 
 For the P59, use operating system 12587603. It supports cable throttles and DBW hardware (pedal, TAC, throttle body) for model years up to 2005. 
 
-But note that for 2006 and 2007 DBW vehicles, compatibility is unknown at this time. Swapping the DBW hardware from 2001-2005 vehicle might make this OS work in a 2006-2007 DBW vehicle, but I'm not certain of that. If you have tried, please contact me on Facebook (Nate Saforverk).
+But note that for 2006 and 2007 DBW vehicles, compatibility is unknown at this time. Swapping in the pedal, TAC module, and throttle body from 2001-2005 vehicle might make this OS work in a 2006-2007 DBW vehicle, but I'm not certain of that. If you have tried, please contact me on Facebook (Nate Saforverk).
 
 For bin and XDF files, see [this section of Snoman's repository.](https://github.com/Snoman002/Engine-Tune-Repository-TunerPro-EFIlive-TunerCat/tree/master/General%20Motors/P59/Software/12587603_Operating_System)
 
