@@ -10,6 +10,7 @@
 * [.bin and XDF Repositories](https://github.com/LegacyNsfw/PcmHacks/wiki/.bin-and-XDF-Repositories)
 * [Logger XML Files](https://github.com/LegacyNsfw/PcmHacks/wiki/Logger-XML-Files)
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
+* [Glossary](https://github.com/LegacyNsfw/PcmHacks/wiki/Glossary)
 * [Acknowledgements](https://github.com/LegacyNsfw/PcmHacks/wiki/Acknowledgements)
 
 **For Developers**
