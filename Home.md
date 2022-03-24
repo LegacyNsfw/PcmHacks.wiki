@@ -1,12 +1,23 @@
 ### What is PCM Hammer?
 
-It's free software that will allow you to read and/or modify the flash memory of the General Motors P01 and P59 Powertrain Control Modules (PCMs) which were used in various GM vehicles from 1999 through 2007. I don't know the complete list of vehicles that use these PCMs, but I know that it includes:
+It's free software that will allow you to read and/or modify the flash memory of the General Motors P01 and P59 Powertrain Control Modules (PCMs) which were used in various GM vehicles from 1999 through 2007 using the LS-series V8, or 4.3L V6. 
 
-* 1999-2004 Corvette
-* F-body Camaro
-* Silverado 
-* Express Van
-* Probably others. 
+|LS-series V8 vehicles|From|To|
+|-|-|-|
+|Chevy Corvette|1999|2004|
+|Chevy F-Body / Camaro|?|?
+|Chevy Silverado|?|?|
+|Chevy Express Van|?|?|
+|Possibly others|?|?|
+|**4.3L V6 vehicles**|**From**|**To**|
+|Chevy Silverado|?|?|
+|GMC Sierra|?|?|
+|Chevy Express Van|?|?|
+|GMC Savana Van|?|?|
+|Chevy Blazer|?|?|
+|GMC Jimmy|?|?|
+|Chevy S10|?|?|
+|GMC Sonoma|?|?|
 
 This software was developed and tested by volunteers and hobbyists, so be careful with it.
 
