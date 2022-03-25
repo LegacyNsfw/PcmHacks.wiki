@@ -2,22 +2,7 @@
 
 It's free software that will allow you to read and/or modify the flash memory of the General Motors P01 and P59 Powertrain Control Modules (PCMs) which were used in various GM vehicles from 1999 through 2007 using the LS-series V8, or 4.3L V6. 
 
-|LS-series V8 vehicles|From|To|
-|-|-|-|
-|Chevy Corvette|1999|2004|
-|Chevy F-Body / Camaro|?|?
-|Chevy Silverado|?|?|
-|Chevy Express Van|?|?|
-|Possibly others|?|?|
-|**4.3L V6 vehicles**|**From**|**To**|
-|Chevy Silverado|?|?|
-|GMC Sierra|?|?|
-|Chevy Express Van|?|?|
-|GMC Savana Van|?|?|
-|Chevy Blazer|?|?|
-|GMC Jimmy|?|?|
-|Chevy S10|?|?|
-|GMC Sonoma|?|?|
+The list of supported vehicles is [here](https://github.com/LegacyNsfw/PcmHacks/wiki/Supported-Pcms).
 
 This software was developed and tested by volunteers and hobbyists, so be careful with it.
 
