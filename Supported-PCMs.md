@@ -1,27 +1,23 @@
 PCM Hammer supports the P01 and P59 families of PCMs. All were used in General Motors vehicles from 1999-2007 that used V8 engines from the LS family. But note that not all LS V8 engines from that period used P01 or P59 PCMs. For example, the 6th generation Corvette came out in 2005 and it used a complete different PCM.
 
-C5 Corvette
+|LS-series V8 vehicles|From|To|Notes|
+|-|-|-|-|
+|Chevy Corvette|1999|2004|99 and 00 use the "896" P01, 01-03 use the "411" P01, 2004 uses the P59|
+|Chevy F-Body / Camaro|?|?| |
+|Chevy Silverado|?|?| |
+|Chevy Express Van|?|?| |
+|Possibly others|?|?| |
+|**4.3L V6 vehicles**|**From**|**To**| |
+|Chevy Silverado|?|?| |
+|GMC Sierra|?|?| |
+|Chevy Express Van|?|?| |
+|GMC Savana Van|?|?| |
+|Chevy Blazer|?|?| |
+|GMC Jimmy|?|?| |
+|Chevy S10|?|?| |
+|GMC Sonoma|?|?| |
 
-* 1997 and 1998 Corvettes are not supported
-* 1999 and 2000 Corvettes used the "896" version of the P01. 
-* 2001-2003 Corvettes used the "411" version of the P01.
-* 2004 Corvettes use the P59.
-
-Camaro
-
-* If you know which years used P01 and P59 PCMs, please open an Issue using the links above, and include the details.
-
-Silverado (Truck)
-
-* If you know which years used P01 and P59 PCMs, please open an Issue using the links above, and include the details.
-
-Express (Van)
-
-* If you know which years used P01 and P59 PCMs, please open an Issue using the links above, and include the details.
-
-Others (?)
-
-* If you know of other vehicles whichused P01 and P59 PCMs, please open an Issue using the links above, and include the details.
+If you know of other vehicles whichused P01 and P59 PCMs, please open an Issue using the links above, and include the details.
 
 # What if my vehicle isn't listed?
 
