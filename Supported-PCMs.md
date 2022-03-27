@@ -7,7 +7,7 @@ PCM Hammer supports the P01 and P59 families of PCMs. All were used in General M
 |Pontiac GTO|2004|2004|LS1, P59|
 |Cadillac CTS-V|2004|2005|LS6, P59|
 |Chevy Silverado|1999|2007|99-02 use the P01, 03-07 use the P59 |
-|Chevy Express Van V8|2001|2007|01-02 use the P01 w/ 4x reluctor, 03-07 use the P59 2/ 24x|
+|Chevy Express Van V8|2001|2007|01-02 use the P01 w/ 4x reluctor, 03-07 use the P59 w/ 24x|
 |Possibly others|?|?| |
 |**4.3L V6 vehicles**|**From**|**To**| |
 |Chevy S10 V6|2001|2004|01-02 use the P01, 03-04 use the P59 |
