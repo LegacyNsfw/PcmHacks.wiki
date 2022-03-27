@@ -1,4 +1,4 @@
-PCM Hammer supports (a subset of) 1999-2007 GM vehicles, but what if you want to read and write the ECU firmware of other vehicles?
+PCM Hammer supports (a subset of) 1999-2007 GM vehicles... but what if you want to read and write the ECU firmware of other vehicles?
 
 ## Subaru
 ### 2002 to ~2015
