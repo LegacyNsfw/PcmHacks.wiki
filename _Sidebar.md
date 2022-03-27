@@ -12,7 +12,7 @@
 * [FAQ](https://github.com/LegacyNsfw/PcmHacks/wiki/FAQ)
 * [Glossary](https://github.com/LegacyNsfw/PcmHacks/wiki/Glossary)
 * [Acknowledgements](https://github.com/LegacyNsfw/PcmHacks/wiki/Acknowledgements)
-* [Related Projects](https://github.com/LegacyNsfw/PcmHacks/wiki/Related-Projects)
+* [Similar Projects](https://github.com/LegacyNsfw/PcmHacks/wiki/Similar-Projects)
 
 **For Developers**
 
