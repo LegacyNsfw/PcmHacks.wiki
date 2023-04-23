@@ -18,6 +18,8 @@ Third, write the new bin file to your PCM. This will take just as long, but agai
 
 After switching operating systems, future changes will only require changing the calibration segment of the flash chip, which takes only a fraction of the time of rewriting the entire flash ship.
 
+Alternatively you may want to check out Universal Patcher. It has grown beyond just patches and is now able to find various editable items in a bin by analysing its structure and looking for patterns. Some operating systems are very well defined, others have limited ability but which may be enough to disable a code or disable VATs. Once it has found the items in the bin file, it can edit the file directly or generate an XDF. It is also able to export an XDF containing any auto detected items for use with tunerpro. These XDFs can be useful for your own use but are not worth sharing or archiving as there is nothing special about them. https://universalpatcher.net/ and https://github.com/joukoy/UniversalPatcher
+
 # Which operating system should you use?
 
 ### For P01 (512kb) PCMs in vehicles that do not need Flex-Fuel
