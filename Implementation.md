@@ -28,3 +28,6 @@ One of the things that makes this process tricky is that you can't be executing 
 
 So again we transmit a kernel to the PCM, execute it, and exchange messages with that kernel to walk through the process of erasing and rewriting the flash memory. Since the kernel is in RAM, not flash, we don't have the problem of pulling the rug out from under ourselves in the middle of the job.
 
+### Also see
+
+AI Generated documentation for the application process flows and code structure: https://deepwiki.com/PcmHammer/PcmHammer
