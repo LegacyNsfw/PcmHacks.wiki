@@ -34,9 +34,18 @@ Read this first: https://www.usbjtag.com/jtagnt/usbjtagnt.pdf
 1. Plug the UsbJtag device into your computer.
 1. Apply 12v power to the board.
 1. Register/activate the UsbJtag device. Sorry for the lack of detail here, I did it months ago.
-1. Click the settings button (gear and wrench icon) and pick Category:ECU, Protocol:BDM, Target:ECU411 (P01) or ECU4111M (P59)
+1. Click the settings button (gear and wrench icon) and pick Category:ECU, Protocol:BDM, and then pick Target:ECU411 (if you are using a P01) or ECU4111M (if you are using a P59)
 1. Click the ID button in the UsbJtag app. You should see something like "Found Address= 00000000 29F800BB". If you see no response, or if you see "Report these values http://www.usbjtag.com/phpbb3 0000h,0000h" then you've soldered to the wrong places or not all of your pogo pins are touching the circuit board.
 
-To write: click the file-open button (looks like a folder containing a sheet of paper) and then click the Write button (has a "W" on it). After writing, verify the result by clicking the Verify button (has a question-mark and a "V"). Note that it is normal for the "program speed" indicator in the status bar start around 12 and steadily drop during the write. Don't be alarmed.
+To write: 
 
-To read: click the Read button (has an "R" on it) and then click the Save button (looks like a 3.5" floppy disc).
+1. click the file-open button (looks like a folder containing a sheet of paper) 
+1. click the Write button (has a "W" on it). 
+1. after writing, verify the result by clicking the Verify button (has a question-mark and a "V"). 
+
+Note that it is normal for the "program speed" indicator in the status bar start around 12 and steadily drop during the write. Don't be alarmed.
+
+To read: 
+
+1. click the Read button (has an "R" on it)
+1. click the Save button (looks like a 3.5" floppy disc (remember those?))
